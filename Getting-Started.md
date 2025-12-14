@@ -48,8 +48,12 @@ Follow steps outlined in https://developer.android.com/studio/install
 High level:
 - Download installer, then drag-and-drop into Applications folder
 - Open Android Studio and run through "Custom" setup wizard to finish install
-    - On Welcome screen, click on "More Actions" --> "SDK Manager" to install some additional SDK Platforms
-        -  Check the latest android version at the time of install
+    - On Welcome screen, click on "More Actions" --> "SDK Manager" to install some additional pieces:
+        - Under "SDK Platforms" tab, check the latest android version at the time of install
+        - Under "SDK Tools" tab, ensure Android SDK Build-Tools, Android Emulator, and Android SDK Platform-Tools are installed
+            - Check Android SDK Command-line Tools and then click "OK"
+- Run `flutter doctor` again in the terminal to see green check marks or fix whatever is needed
+    - E.g. needing to run `flutter doctor --android-licenses` to accept some additional licenses
 
 
 # Flutter Blog
