@@ -7,15 +7,15 @@ Learning resources:
 
 # Install Steps
 
-Follow steps outlined in [this Udemy course](https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/learn/lecture/37213684#overview)
-
-OR
+## Flutter (and Dart)
 
 Go to [Flutter's install page](https://docs.flutter.dev/install) and click "Install with VSCode" 
 
 OR 
 
 Go the manual route via https://docs.flutter.dev/install/manual
+
+Also helpful to watch these steps outlined in [this Udemy course](https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/learn/lecture/37213684#overview).
 
 **Confirm Setup**
 
@@ -25,11 +25,31 @@ In terminal, run the following to ensure setup was successful:
 - `which flutter` - to see where it is running from on your machine
 - `flutter doctor` - to see if everything is prepared for flutter development on your system
 
-## Pro Tips
+**Pro Tips**
 
 To show / hide hidden files on Mac, go to your user folder and press: CMD + Shift + .
 
 Follow [these steps](https://docs.flutter.dev/install/add-to-path) to ensure Flutter is added to your PATH.
+
+## Xcode
+
+Follow steps outlined in https://docs.flutter.dev/platform-integration/ios/setup
+
+High level:
+- Install Xcode from the Mac App Store. Open once to accept license agreement.
+- Set up Xcode command-line tools, download prerequisite tooling, and install Rosetta if on Apple Silicon.
+- Set up iOS emulator - https://docs.flutter.dev/platform-integration/ios/setup#set-up-devices
+    - Then open simulator via `open -a Simulator` --> right click on icon in toolbar to pick which device and change options.
+
+## Android Studio
+
+Follow steps outlined in https://developer.android.com/studio/install
+
+High level:
+- Download installer, then drag-and-drop into Applications folder
+- Open Android Studio and run through "Custom" setup wizard to finish install
+    - On Welcome screen, click on "More Actions" --> "SDK Manager" to install some additional SDK Platforms
+        -  Check the latest android version at the time of install
 
 
 # Flutter Blog
