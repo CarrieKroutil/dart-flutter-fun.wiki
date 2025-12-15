@@ -3,7 +3,9 @@ Welcome to the dart-flutter-fun wiki!
 # Learn Basics
 
 Learning resources:
-- [Learn Flutter](https://flutter.dev/learn)
+- Learn Flutter via https://flutter.dev/learn
+- If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
 
 # Install Steps
 
@@ -60,6 +62,41 @@ High level:
     - On Welcome screen, click on "More Actions" --> "Virtual Device Manager" - in top left, click "Create Virtual Device"
         - Pick a device and ensure under "Additional settings" tab, in "Emulated Performance" section - choose "Hardware" for Graphics acceleration. (Unless it causes problems, then switch to "Automatic")
 
+## IDE
+
+Use VSCode to get started, and install the "Flutter" extension provided by Dart Code (has over 12 million downloads in Dec. 2025)
+
+Get Jetbrains IDE for six months free using code provided in "Course Setup" section [here](https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/learn/lecture/44018186#overview) in Udemy course.
+
+# Quick Start
+
+1. Create a new `flutter_projects` folder
+1. In a terminal, cd into new folder and run `flutter create first_app` to create new folder with app
+
+In order to run your application, type:
+
+``` shell
+$ cd first_app
+$ flutter run
+```
+
+Your application code is in first_app/lib/main.dart. 
+
+Start up an emulator via VSCode:
+1. To open the command palette in VSCode, click "shift + cmd + p" 
+1. Type flutter emu and choose "Launch Emulator"
+1. Pick an emulator to start up
+
+NOTE: this is easier than opening up Android Studio to start up an android device.
+
+VSCode's status bar shows the running emulator. 
+- To enable, go to View --> Appearance --> check "Status Bar"
+- Clicking on running emulator opens command palette to change running device
+
+Ways to start up app:
+- In \lib\main.dart file above the `void main() {` method, click an option - "Run | Debug | Profile"
+- In terminal, type `flutter run`
+- Right-click \lib\main.dart file and choose "Start Debugging" or "Run Without Debugging" options
 
 # Flutter Blog
 
