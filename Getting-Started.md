@@ -54,6 +54,11 @@ High level:
             - Check Android SDK Command-line Tools and then click "OK"
 - Run `flutter doctor` again in the terminal to see green check marks or fix whatever is needed
     - E.g. needing to run `flutter doctor --android-licenses` to accept some additional licenses
+- Set up Android emulator - https://docs.flutter.dev/platform-integration/android/setup
+    - Set up hypervisor - https://developer.android.com/studio/run/emulator-acceleration#hypervisors
+        - Per [here](https://developer.android.com/studio/run/emulator-acceleration#vm-mac) - on macOS, the Android Emulator uses the built-in [Hypervisor.Framework](https://developer.apple.com/documentation/hypervisor), which requires the macOS v10.10 (Yosemite) and higher. However, Android Studio may require higher version for the macOS. In such cases, follow the Android Studio system requirements.
+    - On Welcome screen, click on "More Actions" --> "Virtual Device Manager" - in top left, click "Create Virtual Device"
+        - Pick a device and ensure under "Additional settings" tab, in "Emulated Performance" section - choose "Hardware" for Graphics acceleration. (Unless it causes problems, then switch to "Automatic")
 
 
 # Flutter Blog
